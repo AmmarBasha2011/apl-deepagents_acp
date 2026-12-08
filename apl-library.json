@@ -1,0 +1,20 @@
+{
+  "name": "deepagents_acp",
+  "package": "deepagents-acp",
+  "version": "1.0.0",
+  "title": "مكتبة deepagents_acp — مكتبة deepagents_acp للغة APL للغة APL",
+  "description": "مكتبة deepagents_acp للغة APL. كلمات عربية للغة APL تلف حزمة deepagents_acp.",
+  "entry": "deepagents_acp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "deepagents-acp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "deepagents_acp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-deepagents_acp"
+}
